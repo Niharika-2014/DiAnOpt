@@ -1,0 +1,9 @@
+# Tested with Python 3.13 and the versions below.
+jax>=0.10.0
+numpy>=2.4
+scipy>=1.17
+matplotlib>=3.11
+
+# Optional: Intel MKL PARDISO solver. MKL is available only on x86-64;
+# elsewhere DiAnOpt falls back to SciPy SuperLU.
+pypardiso>=0.4.7; platform_machine == "x86_64" or platform_machine == "AMD64"
